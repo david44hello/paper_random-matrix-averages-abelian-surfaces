@@ -1,9 +1,10 @@
 # Abelian Surfaces Match Random-Matrix Averages in Number Field Towers
 
 **Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Release:** `v1` (December 18, 2026)
+**Release:** `v2` (December 18, 2026; first version `v1`, December 17, 2026)  
+**Preprint:** [Zenodo (`v2`): 10.5281/zenodo.25388335](https://doi.org/10.5281/zenodo.25388335) · [Zenodo (`v1`): 10.5281/zenodo.25327834](https://doi.org/10.5281/zenodo.25327834) · [latest version: 10.5281/zenodo.25327833](https://doi.org/10.5281/zenodo.25327833)
 
-This repository contains the frozen manuscript (`v1`) and public LaTeX source for *Abelian Surfaces Match Random-Matrix Averages in Number Field Towers* (Part IV of a four-paper series on Chebotarev–Sato–Tate laws for abelian surfaces in number field towers).
+This repository contains the frozen manuscript (`v2`, with `v1` preserved alongside) and public LaTeX source for *Abelian Surfaces Match Random-Matrix Averages in Number Field Towers* (Part IV of a four-paper series on Chebotarev–Sato–Tate laws for abelian surfaces in number field towers).
 
 ## Summary
 
@@ -13,13 +14,14 @@ For every abelian surface over a totally real field, the means of `a₁`, `a₁�
 
 | Path | Description |
 | --- | --- |
-| `paper/random_matrix_averages_abelian_surfaces_v1.pdf` | Frozen `v1` manuscript PDF (Part IV, 40 pages) |
-| `paper/random_matrix_averages_abelian_surfaces.tex` | Public LaTeX source for Part IV `v1` |
+| `paper/random_matrix_averages_abelian_surfaces_v2.pdf` | Frozen `v2` manuscript PDF (Part IV, 41 pages) |
+| `paper/random_matrix_averages_abelian_surfaces_v1.pdf` | Frozen `v1` manuscript PDF (Part IV, 40 pages, preserved) |
+| `paper/random_matrix_averages_abelian_surfaces.tex` | Public LaTeX source for Part IV `v2` |
 | `SHA256SUMS` | SHA-256 checksums for the manuscript, source, and repository metadata |
 
 ## Lean 4 Verification Companion
 
-The Lean 4 formalization covering this paper's verified deductions — Theorems F and G and Section 11.6 — is hosted in Part I's companion repository at [`https://github.com/david44hello/paper_chebotarev-sato-tate-abelian-surfaces/tree/v1/lean`](https://github.com/david44hello/paper_chebotarev-sato-tate-abelian-surfaces/tree/v1/lean). Given the stated character means, moment identities, and Weil bounds, the identity covariance and trace-sign lower-density bounds `1/32` and `(6 − √6)/80` of Theorem F, the moments of Theorem G through weight eight (including `588`), and — given integer limits agreeing within each exceptional pair — the vanishing of those integer orders in Section 11.6 for the trivial line are verified in Lean 4 (`v4.35.0`, Mathlib `v4.35.0`, checked with `lake comparator` using `nanoda 0.4.32`) from Lean's three standard axioms. The arithmetic theorems remain outside Lean.
+To the extent permitted by Mathlib, the main results are verified in Lean. The Lean 4 formalization covering this paper's verified deductions — Theorems F and G and Section 11.6 — is hosted in Part I's companion repository at [`https://github.com/david44hello/paper_chebotarev-sato-tate-abelian-surfaces/tree/v1/lean`](https://github.com/david44hello/paper_chebotarev-sato-tate-abelian-surfaces/tree/v1/lean). Given the stated character means, moment identities, and Weil bounds, the identity covariance and trace-sign lower-density bounds `1/32` and `(6 − √6)/80` of Theorem F, the moments of Theorem G through weight eight (including `588`), and — given integer limits agreeing within each exceptional pair — the vanishing of those integer orders in Section 11.6 for the trivial line are verified in Lean 4 (`v4.35.0`, Mathlib `v4.35.0`, checked with `lake comparator` using `nanoda 0.4.32`) from Lean's three standard axioms. The arithmetic theorems remain outside Lean.
 
 ## Rights
 
